@@ -1,5 +1,7 @@
 # bb-boat
 
+![A paper boat with a desk on board sails in a sandbox](https://raw.githubusercontent.com/ai-ecoverse/bb-boat/main/docs/hero.webp)
+
 Run [bb](https://getbb.app) threads on [Boat](https://boat.dev) sandboxes.
 
 Pick **Boat Sandbox** as the environment of a new thread and bb starts a fresh
